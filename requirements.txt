@@ -1,0 +1,10 @@
+torch
+torchvision
+numpy
+opencv-python
+streamlit
+Pillow
+tqdm
+pandas
+scikit-learn
+streamlit-cropper
